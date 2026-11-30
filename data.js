@@ -32,8 +32,7 @@ const data = {
         },
         {
             "name": "Mediastory",
-            "url": "https://mediastory.wwz.im/",
-            "icon": "https://mediastory.wwz.im/apple-icon.png"
+            "url": "https://web.mediastory.cc"
         },
         {
             "name": "FigJam",
@@ -72,10 +71,6 @@ const data = {
         {
             "name": "拍摄事项",
             "url": "https://alidocs.dingtalk.com/i/nodes/AR4GpnMqJzMw5jbghgBeN0kZVKe0xjE3?iframeQuery=entrance%3Ddata%26sheetId%3Ddv19yqvsgs3oebp3pcjys%26viewId%3Dsvv483egebdyzv464wcxd"
-        },
-        {
-            "name": "Mediastory",
-            "url": "https://web.mediastory.cc"
         },
         {
             "name": "冠群影业",
@@ -584,6 +579,11 @@ const data = {
         {
             "name": "Mail.QQ",
             "url": "https://wx.mail.qq.com"
+        },
+        {
+            "name": "Mediastory",
+            "url": "https://mediastory.wwz.im/",
+            "icon": "https://mediastory.wwz.im/apple-icon.png"
         },
         {
             "name": "魔音工坊",
