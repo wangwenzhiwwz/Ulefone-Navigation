@@ -582,8 +582,7 @@ const data = {
         },
         {
             "name": "Mediastory",
-            "url": "https://mediastory.wwz.im/",
-            "icon": "https://mediastory.wwz.im/apple-icon.png"
+            "url": "https://mediastory.wwz.im/"
         },
         {
             "name": "魔音工坊",
