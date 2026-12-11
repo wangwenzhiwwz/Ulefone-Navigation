@@ -32,7 +32,7 @@ const data = {
         },
         {
             "name": "Mediastory",
-            "url": "https://web.mediastory.cc"
+            "url": "https://mediastory.wwz.im/"
         },
         {
             "name": "FigJam",
@@ -577,12 +577,12 @@ const data = {
     ],
     "Other": [
         {
-            "name": "Mail.QQ",
-            "url": "https://wx.mail.qq.com"
+            "name": "Mediastory",
+            "url": "https://web.mediastory.cc"
         },
         {
-            "name": "Mediastory",
-            "url": "https://mediastory.wwz.im/"
+            "name": "Mail.QQ",
+            "url": "https://wx.mail.qq.com"
         },
         {
             "name": "魔音工坊",
