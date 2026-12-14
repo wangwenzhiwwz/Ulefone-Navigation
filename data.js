@@ -32,7 +32,8 @@ const data = {
         },
         {
             "name": "Mediastory",
-            "url": "https://mediastory.wwz.im/"
+            "url": "https://mediastory.wwz.im/",
+            "icon": "https://mediastory.wwz.im/favicon.svg"
         },
         {
             "name": "FigJam",
