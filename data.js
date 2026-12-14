@@ -36,10 +36,6 @@ const data = {
             "icon": "https://mediastory.wwz.im/favicon.svg"
         },
         {
-            "name": "FigJam",
-            "url": "https://www.figma.com/"
-        },
-        {
             "name": "Artlist.io",
             "url": "https://artlist.io/royalty-free-music"
         },
@@ -62,6 +58,10 @@ const data = {
         {
             "name": "Instagram",
             "url": "https://www.instagram.com/ulefone.global/reels/"
+        },
+        {
+            "name": "Mail.QQ",
+            "url": "https://wx.mail.qq.com"
         }
     ],
     "Workspace": [
@@ -578,12 +578,12 @@ const data = {
     ],
     "Other": [
         {
-            "name": "Mediastory",
-            "url": "https://web.mediastory.cc"
+            "name": "FigJam",
+            "url": "https://www.figma.com/"
         },
         {
-            "name": "Mail.QQ",
-            "url": "https://wx.mail.qq.com"
+            "name": "Mediastory",
+            "url": "https://web.mediastory.cc"
         },
         {
             "name": "魔音工坊",
