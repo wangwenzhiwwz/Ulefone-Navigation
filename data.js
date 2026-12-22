@@ -13,17 +13,14 @@ const data = {
             "url": "https://gemini.google.com/app"
         },
         {
-            "name": "Elevenlabs",
-            "url": "https://elevenlabs.io/app/home"
-        },
-        {
-            "name": "LibTV",
-            "url": "https://www.liblib.tv/"
-        },
-        {
             "name": "Google",
             "url": "https://google.wwz.im/",
             "icon": "https://yt3.googleusercontent.com/bAseQlKvNmjdLQrvYWm_q3QDp8C8YKyYI-nYJewgOkPi0JU1_3X9oFgjrEdzkOlXzLGFxFbnsw=s900-c-k-c0x00ffffff-no-rj"
+        },
+        {
+            "name": "Studio",
+            "url": "https://studio.wwz.im/",
+            "icon": "https://studio.wwz.im/logo.png"
         },
         {
             "name": "Wboard",
@@ -108,6 +105,10 @@ const data = {
     ],
     "Generative": [
         {
+            "name": "LibTV",
+            "url": "https://www.liblib.tv/"
+        },
+        {
             "name": "Flow",
             "url": "https://flow.google.com/",
             "icon": "https://app.wwz.im/images/Flow.jpg"
@@ -123,6 +124,10 @@ const data = {
         {
             "name": "Beeble",
             "url": "https://app.beeble.ai/home"
+        },
+        {
+            "name": "Elevenlabs",
+            "url": "https://elevenlabs.io/app/home"
         },
         {
             "name": "Hyper3d",
