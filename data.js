@@ -1,6 +1,11 @@
 const data = {
     "Favorites": [
         {
+            "name": "Google",
+            "url": "https://google.wwz.im/",
+            "icon": "https://yt3.googleusercontent.com/bAseQlKvNmjdLQrvYWm_q3QDp8C8YKyYI-nYJewgOkPi0JU1_3X9oFgjrEdzkOlXzLGFxFbnsw=s900-c-k-c0x00ffffff-no-rj"
+        },
+        {
             "name": "ChatGPT",
             "url": "https://chatgpt.com/"
         },
@@ -13,9 +18,8 @@ const data = {
             "url": "https://gemini.google.com/app"
         },
         {
-            "name": "Google",
-            "url": "https://google.wwz.im/",
-            "icon": "https://yt3.googleusercontent.com/bAseQlKvNmjdLQrvYWm_q3QDp8C8YKyYI-nYJewgOkPi0JU1_3X9oFgjrEdzkOlXzLGFxFbnsw=s900-c-k-c0x00ffffff-no-rj"
+            "name": "Artlist.io",
+            "url": "https://artlist.io/royalty-free-music"
         },
         {
             "name": "Studio",
@@ -31,10 +35,6 @@ const data = {
             "name": "Mediastory",
             "url": "https://mediastory.wwz.im/",
             "icon": "https://mediastory.wwz.im/favicon.svg"
-        },
-        {
-            "name": "Artlist.io",
-            "url": "https://artlist.io/royalty-free-music"
         },
         {
             "name": "Youtube",
@@ -55,6 +55,10 @@ const data = {
         {
             "name": "Instagram",
             "url": "https://www.instagram.com/ulefone.global/reels/"
+        },
+        {
+            "name": "Antigravity",
+            "url": "https://antigravity.google.com/r/89833303-f00f-4a8f-a025-c5b0e93507a8-v2?p=c%2Fe59b82e7-674e-471b-8af0-6abaaa17bd6a%3Fproject%3Da6aa4b69-b361-4cfc-99c6-bc5be2cc4fc3"
         },
         {
             "name": "Mail.QQ",
